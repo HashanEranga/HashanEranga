@@ -6,6 +6,7 @@ I build LLM applications, RAG pipelines, and AI agents for enterprise healthcare
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://hashaneranga.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hashaneranga)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Hashan-Perera-4)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:erangahashanperera@gmail.com)
 
 ## What I work on
@@ -30,9 +31,15 @@ I build LLM applications, RAG pipelines, and AI agents for enterprise healthcare
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| Glycemic Load Prediction ([API](https://github.com/HashanEranga/glycemic_load_backend), [UI](https://github.com/HashanEranga/glycemic_load_frontend)) | Predicts glycemic load from food nutrients and portion size with a Random Forest model | scikit-learn, FastAPI, MongoDB |
+| PredictGL — Glycemic Load Prediction ([API](https://github.com/HashanEranga/glycemic_load_backend), [UI](https://github.com/HashanEranga/glycemic_load_frontend)) | ML web app predicting portion-aware and mixed-meal glycemic load from food nutrients (published in *Nutrition & Food Science*) | scikit-learn, FastAPI, MongoDB, Angular |
 | [Brain Tumour Detection](https://github.com/HashanEranga/ML-Project-Brain-Tumor-Detection) | Trains a convolutional neural network to classify MRI images | TensorFlow/Keras, OpenCV |
 | [Data Cleaning](https://github.com/HashanEranga/MachineLearning-DataCleaning) | Cleans five public datasets, including imputation and outlier treatment | pandas, NumPy, Matplotlib |
+
+## Research and publications
+
+- **Journal Article (*Nutrition & Food Science*, Emerald, Dec 2026)** — S. K. Bhagya, L. M. Bandara, **H. E. Perera**, P. Wijesekara, G. M. Somaratne, and A. Chandrasekara, *"Estimating glycemic load from food composition data: development and independent evaluation of a machine learning model"*, [doi:10.1108/NFS-05-2026-0250](https://doi.org/10.1108/NFS-05-2026-0250). Benchmarked 6 regression models on 775 foods (Random Forest R² = 0.80, RMSE = 9.5) and outperformed the Lee et al. (2021) equation on an independent 74-food benchmark (RMSE = 7.75 vs. 10.48, R² = 0.744 vs. 0.532, p = 0.000124).
+- **Conference Paper (BIIRC 2025)** — N. K. B. L. M. Bandara, G. S. K. Bhagya, **A. L. H. E. Perera**, G. M. Somaratne, and A. Chandrasekara, *"Development of a Multilayer Perceptron Architecture to Improve Glycemic Load Estimation from Nutritional Features over Traditional Machine Learning Models"*, *Proceedings of the 3rd Business and ICT International Research Conference (BIIRC)*, Vol. 1(3), pp. 182–186, 2025. Improved glycemic load estimation with a custom MLP (R² = 0.84, RMSE = 8.14) over Random Forest, XGBoost, and SVR.
+- **Conference Paper (iPURSE 2025)** — G. S. K. Bhagya, N. K. B. L. M. Bandara, **A. L. H. E. Perera**, S. P. Wijesekara, G. M. Somaratne, and A. Chandrasekara, *"PredictGL: An AI-Driven Web Application for Glycemic Load Prediction Using Nutritional Composition Data"*, *Proceedings of the Peradeniya University International Research Symposium and Exposition (iPURSE)*, Vol. 26, 2025. Presented the PredictGL web application with usability testing (n = 40; 90% higher confidence) and domain-expert evaluation (n = 31).
 
 ## Skills
 
